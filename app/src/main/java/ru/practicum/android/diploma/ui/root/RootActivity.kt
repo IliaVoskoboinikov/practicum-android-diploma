@@ -11,6 +11,7 @@ class RootActivity : AppCompatActivity() {
         setContentView(R.layout.activity_root)
 
         // Пример использования access token для HeadHunter API
+        // todo
         networkRequestExample(accessToken = BuildConfig.API_ACCESS_TOKEN)
     }
 
